@@ -34,7 +34,7 @@
 
 ---
 
-### 📌 Featured project
+### 📌 Featured projects
 
 **[UCL Predictor](https://github.com/mooteztoumi/UCL-predictor)** — a Champions League match-outcome predictor (Win/Draw/Loss) trained on real historical UEFA data, using Elo ratings, team form, and match statistics.
 
@@ -43,6 +43,14 @@
     <img src="https://img.shields.io/badge/Live%20Demo-1769FF?style=for-the-badge&logo=streamlit&logoColor=white" />
   </a>
   <a href="https://github.com/mooteztoumi/UCL-predictor">
+    <img src="https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+**[Brazil Airfare Analysis](https://github.com/mooteztoumi/brazil-airfare-analysis)** — an analysis of domestic flight pricing trends in Brazil.
+
+<p align="left">
+  <a href="https://github.com/mooteztoumi/brazil-airfare-analysis">
     <img src="https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
